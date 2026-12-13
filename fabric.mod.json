@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "tvstream",
+  "version": "${version}",
+  "name": "TvStream (local)",
+  "description": "Показывает окно любой Windows-игры прямо в Minecraft (оверлей) и передаёт ей нажатия клавиш. Всё локально: на сервер ничего не отправляется, плагин не нужен.",
+  "authors": ["TvScreen"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": { "client": ["me.tvscreen.mod.TvStreamMod"] },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.4",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
